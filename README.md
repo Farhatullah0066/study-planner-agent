@@ -34,8 +34,8 @@ OrchestratorAgent  (routes requests)
     ├──► PlannerAgent  (study schedule generation)
     │         │
     │         └──► MCP Tools:
-    │               ├── calculate_days_until_exam
-    │               └── get_study_priority_order
+    │               ├── calculate\_days\_until\_exam
+    │               └── get\_study\_priority\_order
     │
     └──► QuizAgent  (practice question generation)
 
@@ -79,7 +79,7 @@ study-planner-agent/
 │   ├── planner.py         # Generates study schedules
 │   └── quiz.py            # Generates practice questions
 ├── tools/
-│   ├── date_calculator.py # MCP tools for exam date calculation
+│   ├── date\_calculator.py # MCP tools for exam date calculation
 │   └── security.py        # Input sanitization and validation
 ├── main.py                # Entry point — interactive CLI
 ├── requirements.txt       # Python dependencies
@@ -115,13 +115,13 @@ Create a study schedule
 ```
 You: I have Math exam on 2026-07-05 and Physics on 2026-07-08. I study 2 hours a day.
 Study Assistant: Here is your personalized study plan...
-[generates full day-by-day Pomodoro schedule prioritized by exam date]
+\[generates full day-by-day Pomodoro schedule prioritized by exam date]
 ```
 Generate quiz questions
 ```
 You: Quiz me on Newton's Laws of Motion
 Study Assistant: Here are 5 practice questions...
-[generates 3 multiple choice + 2 short answer questions with answers]
+\[generates 3 multiple choice + 2 short answer questions with answers]
 ```
 Security in action
 ```
